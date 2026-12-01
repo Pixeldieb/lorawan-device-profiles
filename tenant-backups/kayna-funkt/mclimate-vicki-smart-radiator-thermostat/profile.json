@@ -395,6 +395,10 @@
       "kind": "STRING",
       "name": "operationalMode"
     },
+    "patchVersion": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
     "perceiveAsOnline": {
       "kind": "STRING",
       "name": "perceiveAsOnline"
