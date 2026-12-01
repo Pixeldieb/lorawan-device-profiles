@@ -1,3 +1,4 @@
+var i;
 // Thermokon Sensortechnik GmbH 
 // Payload Parser for Thermokon LoRaWAN devices
 // -Revision A-

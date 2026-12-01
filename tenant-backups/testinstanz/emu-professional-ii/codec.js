@@ -1,3 +1,4 @@
+var data, crc8Received, dataToCheck, value, entry, indexOfDataType, dataType;
 /**
 * MIT License
 * Copyright (c) 2021 EMU Electronic AG (https://www.emuag.ch/). All rights reserved.

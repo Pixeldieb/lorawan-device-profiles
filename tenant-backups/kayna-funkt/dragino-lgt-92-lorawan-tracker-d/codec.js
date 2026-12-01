@@ -1,3 +1,4 @@
+var sensor_mode, semsor_mod, panackmd, value;
 function datalog(i,bytes){
   var aa= (bytes[1+i]<<8 | bytes[2+i]);
   var bb= (bytes[3+i]<<8 | bytes[4+i]);

@@ -1,3 +1,4 @@
+var data_sum;
 function decodeUplink(input) {
         return { 
             data: Decode(input.fPort, input.bytes, input.variables)
