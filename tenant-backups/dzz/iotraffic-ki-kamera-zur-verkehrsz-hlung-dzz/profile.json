@@ -1,0 +1,207 @@
+{
+  "abp_params": null,
+  "adr_algorithm_id": "default",
+  "allow_roaming": false,
+  "app_layer_params": {
+    "ts003_f_port": 0,
+    "ts003_version": null,
+    "ts004_f_port": 0,
+    "ts004_version": null,
+    "ts005_f_port": 0,
+    "ts005_version": null
+  },
+  "auto_detect_measurements": true,
+  "class_b_params": null,
+  "class_c_params": {
+    "timeout": 120
+  },
+  "description": "Kopie des globalen Profils iotec iotraffic für den Mandanten DZZ, mit Messgrößen für Device Metrics. Decoder nur im privaten Repo kayna-funkt/lorawan-device-profiles.",
+  "device_status_req_interval": 1,
+  "firmware_version": "",
+  "flush_queue_on_activate": true,
+  "mac_version": "1.0.3",
+  "measurements": {
+    "bicycle_1": {
+      "kind": "ABSOLUTE",
+      "name": "Fahrrad, Zähllinie 1"
+    },
+    "bicycle_2": {
+      "kind": "ABSOLUTE",
+      "name": "Fahrrad, Zähllinie 2"
+    },
+    "bus_1": {
+      "kind": "ABSOLUTE",
+      "name": "Bus, Zähllinie 1"
+    },
+    "bus_2": {
+      "kind": "ABSOLUTE",
+      "name": "Bus, Zähllinie 2"
+    },
+    "car_1": {
+      "kind": "ABSOLUTE",
+      "name": "Pkw, Zähllinie 1"
+    },
+    "car_2": {
+      "kind": "ABSOLUTE",
+      "name": "Pkw, Zähllinie 2"
+    },
+    "cpu_pct": {
+      "kind": "GAUGE",
+      "name": "CPU-Last %"
+    },
+    "cpu_temp": {
+      "kind": "GAUGE",
+      "name": "CPU-Temperatur °C"
+    },
+    "disc_pct": {
+      "kind": "GAUGE",
+      "name": "Speicher belegt %"
+    },
+    "error_code": {
+      "kind": "GAUGE",
+      "name": "Fehlercode KI-Modul"
+    },
+    "from_time": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "from_time_hhmm": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "gpu_temp": {
+      "kind": "GAUGE",
+      "name": "GPU-Temperatur °C"
+    },
+    "gpu_usage": {
+      "kind": "GAUGE",
+      "name": "GPU-Last %"
+    },
+    "info_humidity": {
+      "kind": "GAUGE",
+      "name": "Feuchte Gehäuse %"
+    },
+    "info_payload_version": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "info_pressure": {
+      "kind": "GAUGE",
+      "name": "Luftdruck Gehäuse Pa"
+    },
+    "info_temperature": {
+      "kind": "GAUGE",
+      "name": "Temperatur Gehäuse °C"
+    },
+    "info_voltage": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "lines_0": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "lines_1": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "motorbike_1": {
+      "kind": "ABSOLUTE",
+      "name": "Motorrad, Zähllinie 1"
+    },
+    "motorbike_2": {
+      "kind": "ABSOLUTE",
+      "name": "Motorrad, Zähllinie 2"
+    },
+    "network_if_status": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "os_load_15_average": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "os_load_1_average": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "os_load_5_average": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "payload_version": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "person_1": {
+      "kind": "ABSOLUTE",
+      "name": "Fußgänger, Zähllinie 1"
+    },
+    "person_2": {
+      "kind": "ABSOLUTE",
+      "name": "Fußgänger, Zähllinie 2"
+    },
+    "ram_pct": {
+      "kind": "GAUGE",
+      "name": "RAM belegt %"
+    },
+    "swap_pct": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "timestamp": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "to_time": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "to_time_hhmm": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "train_1": {
+      "kind": "ABSOLUTE",
+      "name": "Zug, Zähllinie 1"
+    },
+    "train_2": {
+      "kind": "ABSOLUTE",
+      "name": "Zug, Zähllinie 2"
+    },
+    "truck_1": {
+      "kind": "ABSOLUTE",
+      "name": "Lkw, Zähllinie 1"
+    },
+    "truck_2": {
+      "kind": "ABSOLUTE",
+      "name": "Lkw, Zähllinie 2"
+    },
+    "uptime": {
+      "kind": "GAUGE",
+      "name": "Laufzeit KI-Modul"
+    },
+    "vmem_pct": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "voltage": {
+      "kind": "UNKNOWN",
+      "name": ""
+    }
+  },
+  "name": "iotraffic - KI-Kamera zur Verkehrszählung (DZZ)",
+  "payload_codec_runtime": "JS",
+  "reg_params_revision": "A",
+  "region": "EU868",
+  "region_config_id": null,
+  "relay_params": null,
+  "rx1_delay": 0,
+  "supported_uplink_data_rates": [],
+  "supports_class_b": false,
+  "supports_class_c": true,
+  "supports_otaa": true,
+  "tags": {},
+  "uplink_interval": 3600,
+  "vendor_profile_id": 0
+}

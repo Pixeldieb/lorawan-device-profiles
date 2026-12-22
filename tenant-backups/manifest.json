@@ -1,6 +1,12 @@
 [
   {
     "codec": "codec.js",
+    "name": "iotraffic - KI-Kamera zur Verkehrszählung (DZZ)",
+    "path": "dzz/iotraffic-ki-kamera-zur-verkehrsz-hlung-dzz",
+    "tenant": "DZZ"
+  },
+  {
+    "codec": "codec.js",
     "name": "MClimate Vicki - Smart Radiator Thermostat",
     "path": "gemeinde-wethautal/mclimate-vicki-smart-radiator-thermostat",
     "tenant": "Gemeinde Wethautal"
