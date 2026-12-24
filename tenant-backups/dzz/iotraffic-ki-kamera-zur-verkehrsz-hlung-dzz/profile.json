@@ -145,6 +145,22 @@
       "kind": "GAUGE",
       "name": "RAM belegt %"
     },
+    "stm_what": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "stm_what_string": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "stm_why": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
+    "stm_why_string": {
+      "kind": "UNKNOWN",
+      "name": ""
+    },
     "swap_pct": {
       "kind": "UNKNOWN",
       "name": ""
